@@ -1,5 +1,11 @@
 LAST UPDATES:
 
+Update 00623 2016-09-15
+- eccUpdate
+  - v1.2.0.2
+    - Fixed a bug where message that there are 0 updates are available.
+- MobygamesImporter, fixed MsgBox apearing (debug line activated)
+
 ----- ECC v1.21 -----
 
 Update 00622 2016-09-14
